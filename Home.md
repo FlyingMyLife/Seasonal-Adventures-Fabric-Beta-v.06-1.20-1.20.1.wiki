@@ -8,6 +8,7 @@
 
 **Seasonal Adventures** — это мод, вдохновленный сезонами Лололошки, который добавляет новые механики, блоки, предметы и возможности в Minecraft, погружая игрока в увлекательный и атмосферный мир.
 
+[![Modrinth](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@2/assets/cozy/available/modrinth_64h.png)](https://modrinth.com/mod/seasonal_adventures)
 ---
 
 ## Доступные разделы
